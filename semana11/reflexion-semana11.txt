@@ -1,0 +1,8 @@
+Es importante que una plataforma comunitaria tenga una base de datos porque permite guardar la informacion de forma organizada.
+La autenticacion de usuarios ayuda a controlar quien puede acceder a cada funcion del sistema.
+Esto evita que personas no autorizadas modifiquen la informacion.
+Tambien protege los datos personales de los usuarios.
+Una plataforma segura genera mayor confianza en la comunidad.
+Ademas, facilita el seguimiento de las causas y los apoyos registrados.
+La proteccion de la informacion reduce los riesgos de perdida o uso indebido de los datos.
+Por estas razones, la seguridad y la organizacion son fundamentales en una plataforma tecnologica comunitaria.

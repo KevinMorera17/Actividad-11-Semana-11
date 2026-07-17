@@ -1,0 +1,4 @@
+La plataforma tendria un formulario para crear una nueva causa comunitaria con titulo, descripicion y fecha.
+Tambien mostraria una lista de las causas disponibles para que cualquier usuario pueda consultarlas.
+Cada causa tendria un boton para apoyarla y un contador con el numero de paoyos recibidos.
+La interfaz seria sencilla, facil de usar y no mostraria informacion privada de los usuarios.

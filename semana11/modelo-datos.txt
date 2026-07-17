@@ -1,0 +1,16 @@
+Entidad: Causa
+campos principales:
+-id
+-titulo
+-descripcion
+-fecha
+proposito:
+guardar las causas comunitarias que seran publicadas para que las personas puedan conocerlas y participar.
+entidad: apoyo
+campos principales:
+-id
+-causa_id
+-usuario
+-fecha
+proposito:
+registrar los apoyos recibidos por cada causa para llevar un control de la participacion cuidadana.
